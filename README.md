@@ -44,9 +44,7 @@ Or on [Smithery.ai](https://smithery.ai): search **partnerforge-mcp**.
 
 👉 **[Get Pro License on Gumroad](https://amygraphics.gumroad.com/l/mcp-pro)**
 
-### 🪙 Pay with Solana USDC
 
-Send to this wallet, then POST your tx signature to `/verify-solana`:
 
 ```
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
